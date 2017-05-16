@@ -8,9 +8,6 @@ int testX = 5;
 int testY = 5;
 
 
-### ------------------------------------------------
-
-
 ## Second, you need to make a movement engine:
 
 // I recommend putting this in a function for the next step.
@@ -68,9 +65,6 @@ void moveTest(int(width), int(height)) {
 Keep in mind that this will only be executed every time the player presses a button if you follow the next step.
 
 
-### ------------------------------------------------
-
-
 ## Third, put this function in the events() function:
 
 void events() {
@@ -94,9 +88,6 @@ void events() {
 	**moveTest(frameWidth, frameWidth)**
 
 }
-
-
-### ------------------------------------------------
 
 
 ## Last, put your character in the drawPack() function:

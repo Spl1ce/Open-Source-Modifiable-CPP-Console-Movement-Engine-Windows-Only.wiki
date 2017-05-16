@@ -17,7 +17,7 @@ int testY = 5;`
 // You might need the width and height vars as they will tell if the player is out of bounds or not.
 
 
-`void moveTest(int(width), int(height)) {
+`void moveTest(int(width), int(height)) { \n
 	int iteration = 1;
 	if (iteration = 1) {
 		randomCharX = 5;

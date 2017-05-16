@@ -18,47 +18,27 @@ int testY = 5;`
 
 
 `void moveTest(int(width), int(height)) {
-
 	int iteration = 1;
-
 	if (iteration = 1) {
-
 		randomCharX = 5;
-
 		randomCharY = 5;
-
 		iteration = 2;
-
 	}
-
 	if (iteration = 2) {
-
 		randomCharX = 6;
-
 		randomCharY = 5;
 		iteration = 3;
-
 	}
-
 	if (iteration = 3) {
-
 		randomCharX = 6;
-
 		randomCharY = 6;
-
 		iteration = 4;
-
 	}
-
 	if (iteration = 4) {
-
 		randomCharX = 5;
-
 		randomCharY = 6;
-
 		iteration = 1;
-
-	}`
+}`
 
 
 Keep in mind that this will only be executed every time the player presses a button if you follow the next step.

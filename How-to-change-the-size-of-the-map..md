@@ -10,6 +10,6 @@ const int frameHeight = 30;
 
 Edited:
 ```
-const int frameWidth = **40**;
-const int frameHeight = **60**;
+const int frameWidth = *40;
+const int frameHeight = *60;
 ```

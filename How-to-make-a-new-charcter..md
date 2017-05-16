@@ -16,6 +16,7 @@ int testY = 5;
 
 // You might need the width and height vars as they will tell if the player is out of bounds or not.
 
+`
 void moveTest(int(width), int(height)) {
 
 	int iteration = 1;
@@ -61,12 +62,13 @@ void moveTest(int(width), int(height)) {
 	}
 
 }
+`
 
 Keep in mind that this will only be executed every time the player presses a button if you follow the next step.
 
 
 ## Third, put this function in the events() function:
-
+`
 void events() {
 
 	drawWorld(frameWidth, frameHeight, playerX, playerY, stoneX, stoneY);
@@ -86,9 +88,8 @@ void events() {
 	moveRandom();
 
 	**moveTest(frameWidth, frameWidth)**
-
 }
-
+`
 
 ## Last, put your character in the drawPack() function:
 
@@ -97,7 +98,7 @@ void events() {
 // Leave "h" there, that is for telling the function what line it is on. This will execute when "h" is equal to your characters Y.
 
 // The last comma is the symbol. It can be as many characters as you want but if it is more that 1, it will draw over the frame.
-
+`
 void drawPack() {
 
 	drawChar(h, randomCharX, randomCharY, "?");
@@ -107,6 +108,5 @@ void drawPack() {
 	drawChar(h, stoneX, stoneY, "$");
 
 	**drawChar(h, testX, test, "T")**
-
 }
-
+`

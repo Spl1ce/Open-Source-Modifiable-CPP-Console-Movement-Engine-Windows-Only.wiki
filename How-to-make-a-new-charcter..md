@@ -3,9 +3,9 @@
 
 ## First, you need to make its X and Y coordinates:
 
-### Name this whatever you want, as long as you know what is X and what is Y
+##### Name this whatever you want, as long as you know what is X and what is Y
 
-### Be sure to place this outside of a function so it can be a global variable.
+##### Be sure to place this outside of a function so it can be a global variable.
 
 ```
 int testX = 5;
@@ -16,12 +16,11 @@ int testY = 5;
 
 ## Second, you need to make a movement engine:
 
-### I recommend putting this in a function for the next step.
+##### I recommend putting this in a function for the next step.
 
-### Note, the Y is flipped so higher means further down.
+##### Note, the Y is flipped so higher means further down.
 
-### You might need the width and height vars as they will tell if the player is out of bounds or not.
-
+##### You might need the width and height vars as they will tell if the player is out of bounds or not.
 
 ```
 void moveTest(int(width), int(height)) {
@@ -48,12 +47,12 @@ void moveTest(int(width), int(height)) {
 }
 ```
 
-### Keep in mind that this will only be executed every time the player presses a button if you follow the next step.
+##### Keep in mind that this will only be executed every time the player presses a button if you follow the next step.
 
 
 ## Third, put this function in the events() function:
 
-### I recommend putting this with all the other move functions so everything moves changes positions before the render.
+##### I recommend putting this with all the other move functions so everything moves changes positions before the render.
 
 ```
 void events() {
@@ -73,11 +72,11 @@ void events() {
 
 ## Last, put your character in the drawPack() function:
 
-### Characters that come last are drawn on top.
+##### Characters that come last are drawn on top.
 
-### Leave "h" there, that is for telling the function what line it is on. This will execute when "h" is equal to your characters Y.
+##### Leave "h" there, that is for telling the function what line it is on. This will execute when "h" is equal to your characters Y.
 
-### The last comma is the symbol. It can be as many characters as you want but if it is more that 1, it will draw over the frame.
+##### The last comma is the symbol. It can be as many characters as you want but if it is more that 1, it will draw over the frame.
 
 ```
 void drawPack() {

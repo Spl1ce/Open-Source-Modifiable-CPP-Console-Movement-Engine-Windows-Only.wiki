@@ -3,9 +3,9 @@
 
 ## First, you need to make its X and Y coordinates: 
 
-```int testX = 5;
+``` int testX = 5;
 
-int testY = 5;```
+int testY = 5; ```
 
 
 ## Second, you need to make a movement engine:

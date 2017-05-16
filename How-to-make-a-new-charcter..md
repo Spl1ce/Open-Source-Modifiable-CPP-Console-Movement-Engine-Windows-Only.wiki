@@ -1,14 +1,14 @@
 # Making your own characters.
 
 
-## First, you need to make its X and Y coordinates: 
+**First, you need to make its X and Y coordinates:**
 
 ``` int testX = 5;
 
 int testY = 5; ```
 
 
-## Second, you need to make a movement engine:
+**Second, you need to make a movement engine:**
 
 // I recommend putting this in a function for the next step.
 
@@ -44,7 +44,7 @@ int testY = 5; ```
 Keep in mind that this will only be executed every time the player presses a button if you follow the next step.
 
 
-## Third, put this function in the events() function:
+**Third, put this function in the events() function:**
 
 ```void events() {
 	drawWorld(frameWidth, frameHeight, playerX, playerY, stoneX, stoneY);
@@ -60,7 +60,7 @@ Keep in mind that this will only be executed every time the player presses a but
 }```
 
 
-## Last, put your character in the drawPack() function:
+**Last, put your character in the drawPack() function:**
 
 // Characters that come last are drawn on top.
 

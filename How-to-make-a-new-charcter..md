@@ -22,7 +22,7 @@ int testY = 5;
 
 ##### You might need the width and height vars as they will tell if the player is out of bounds or not.
 
-####### This is random code that I made as a movement engine. Yours may be completely different.
+_This is random code that I made as a movement engine. Yours may be completely different._
 
 ```
 void moveTest(int(width), int(height)) {
